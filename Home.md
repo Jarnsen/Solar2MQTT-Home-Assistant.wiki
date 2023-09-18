@@ -52,8 +52,9 @@ https://youtu.be/44vWgvT_wQc
 
 **2. The device itself**
 
-![5](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/cdeed020-c04c-46b4-a269-5c71cfd8b42e)
-![6](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/53823024-9169-4930-877c-2d2effd953ec)
+![5](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/88496533-d174-4019-9d51-46eaeae3c4ac)
+![6](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/8b9b82e7-64e2-4fac-9720-546120ebac00)
+
 
 
 
