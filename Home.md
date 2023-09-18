@@ -1,0 +1,65 @@
+The integration of Victron2MQTT in HomeAssistant has changed fundamentally. SoftWareCrash and Jarnsen did a Discover together. This means that no entries are required in the configuration.yaml to create the sensors.
+
+# Requirements:
+
+
+**1. MQTT broker installed in HomeAssistant**
+
+https://youtu.be/44vWgvT_wQc
+
+
+**2. Victon2MQTT must be installed and configured.**
+
+![0](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/3e64a4b7-74dc-4ff0-b835-d271351c3f61)
+
+
+**3. There must be data in the WebUI.**
+
+
+![1](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/3b1c7c6c-72dd-4b83-9cce-ec6430364eaa)
+
+
+
+
+# Integration in HomeAssistant:
+
+
+
+**1. Check whether data is available in the WebUI!!**
+
+
+![1](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/ed410dfa-9396-4aff-9d81-096cc360031f)
+
+
+
+**2. Go to the address bar of the browser in WebUI and enter http://WebUI-IP/set?ha**
+
+
+![2](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/5378d5df-1fe3-4ecb-a1ce-6b3bc4e84a7c)
+![3](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/11c1c43b-3e99-47a5-8232-98cd539cdd56)
+
+
+
+
+# Display in HomeAssistant
+
+
+**1. As a device in MQTT list**
+
+![4](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/0469b123-a505-4977-8b05-1776b8dac098)
+
+
+
+**2. The device itself**
+
+![5](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/cdeed020-c04c-46b4-a269-5c71cfd8b42e)
+![6](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/53823024-9169-4930-877c-2d2effd953ec)
+
+
+
+**3. In the dashboard**
+
+![7](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/7fa2a8a2-6d35-4cad-8161-1ed296bc6e01)
+![8](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/82cc15e4-8b67-4901-9000-011e5e33b012)
+
+
